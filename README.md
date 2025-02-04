@@ -21,3 +21,8 @@ AFL_PYTHON_ONLY=1 AFL_PYTHON_MODULE="pymodules.python-mutators" PYTHONPATH=. ./a
 
 ## WebAssembly Corpus
 We make our WebAssembly corpus publicly available. [Download](https://drive.google.com/file/d/1eJgGMeEd4dg_RvuSOXP3zQrnxWEBdChJ/view?usp=sharing)
+
+
+## Bug Confirmation
+1. Feed the corresponding test inputs [test cases] to the target WebAssembly runtime [path to the vm]
+2. Check the reported bug information.
