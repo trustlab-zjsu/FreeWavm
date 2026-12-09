@@ -29,17 +29,19 @@ We make our WebAssembly corpus publicly available. [Download](https://drive.goog
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1145/3728877).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1145/3728877) · [Google Scholar](https://scholar.google.com/scholar?q=%22FreeWavm%3A+Enhanced+WebAssembly+Runtime+Fuzzing+Guided+by+Parse+Tree+Mutation+and+Snapshot%22)
 
 ```bibtex
 @article{qian2025freewavm,
-  title = {{FreeWavm}: Enhanced {WebAssembly} Runtime Fuzzing Guided by Parse Tree Mutation and Snapshot},
-  author = {Qian, Peng and Ying, Xinlei and Wang, Jiashui and Liu, Long and Zhang, Lun and Chen, Jianhai and He, Qinming},
-  journal = {Proceedings of the ACM on Software Engineering},
-  year = {2025},
-  volume = {2},
-  number = {ISSTA},
-  pages = {159--181},
-  doi = {10.1145/3728877}
+  title={FreeWavm: Enhanced WebAssembly Runtime Fuzzing Guided by Parse Tree Mutation and Snapshot},
+  author={Qian, Peng and Ying, Xinlei and Wang, Jiashui and Liu, Long and Zhang, Lun and Chen, Jianhai and He, Qinming},
+  journal={Proceedings of the ACM on Software Engineering},
+  volume={2},
+  number={ISSTA},
+  pages={159--181},
+  year={2025},
+  publisher={ACM, New York, NY, USA}
 }
 ```
