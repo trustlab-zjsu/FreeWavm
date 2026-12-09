@@ -26,3 +26,20 @@ We make our WebAssembly corpus publicly available. [Download](https://drive.goog
 ## Bug Confirmation
 1. Feed the corresponding test inputs [test cases] to the target WebAssembly runtime [path to the vm]
 2. Check the reported bug information.
+
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1145/3728877).
+
+```bibtex
+@article{qian2025freewavm,
+  title = {{FreeWavm}: Enhanced {WebAssembly} Runtime Fuzzing Guided by Parse Tree Mutation and Snapshot},
+  author = {Qian, Peng and Ying, Xinlei and Wang, Jiashui and Liu, Long and Zhang, Lun and Chen, Jianhai and He, Qinming},
+  journal = {Proceedings of the ACM on Software Engineering},
+  year = {2025},
+  volume = {2},
+  number = {ISSTA},
+  pages = {159--181},
+  doi = {10.1145/3728877}
+}
+```
