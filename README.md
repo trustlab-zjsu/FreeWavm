@@ -29,8 +29,6 @@ We make our WebAssembly corpus publicly available. [Download](https://drive.goog
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1145/3728877) · [Google Scholar](https://scholar.google.com/scholar?q=%22FreeWavm%3A+Enhanced+WebAssembly+Runtime+Fuzzing+Guided+by+Parse+Tree+Mutation+and+Snapshot%22)
 
 ```bibtex
